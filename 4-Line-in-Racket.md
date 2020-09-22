@@ -1,18 +1,22 @@
 ## Instituto Tecnológico de Costa Rica
 
 Área Académica de Ingeniería en Computadores
+
 (Computer Engineering Academic Area)
 
 Programa de Licenciatura en Ingeniería en Computadores
+
 (Licentiate Degree Program in Computer Engineering)
 
 Curso: CE-3104 Lenguajes, compiladores e intérpretes
+
 (Course: CE-3104 Lenguajes, compiladores e interpretes)
 
 
 
 
 Tarea #1: 4 en línea 
+
 (Project #1: 4 line)
 
  ## Realizado por:
@@ -27,5 +31,6 @@ Made by:
 
 
 Fecha: Cartago, Septiembre 30, 2020
+
 (Date: Cartago, september 30th,  2020)
 
